@@ -1,5 +1,5 @@
 ## DeSerialiser
-----
+
 ### Serialize.ToXml
 ##### The problem solved
 Every time one wants to serialise an object to XML one has to go google hunting.  With this method it is already solved and unit tested.
