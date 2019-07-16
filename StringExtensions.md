@@ -1,4 +1,35 @@
 ## StringExtensions
+
+----
+### Left, Right and Mid
+##### The problem solved
+Today's functionality for taking left, right and mid of a string is not as easy as Left$(mystring,length), Right$(mystring,length) and Mid$(mystring,startIndex,length) from the BASIC hey days.
+
+Feel free to take Left, Right and Mid of a string without being afraid of stepping outside the string length as we are with Substr.
+```csharp
+"SplitAt".Left(5) => "Split"
+"SplitAt".Right(2) => "At"
+"SplitAt".Left(100) => "SplitAt"
+"SplitAt".Mid(4,2) => "tA"
+"SplitAt".Mid(5,100) => "At"
+"SplitAt".Mid(6,3) => "itA"
+```
+
+----
+### SplitAt
+##### The problem solved
+Splitting a string is often needed.  The built in Split method cannot split at a certain index or with a string as splitter.
+
+Split a string at a certain index.
+```csharp
+"SplitAt".SplitAt(5) => [ "Split", "At" ]
+```
+
+Split a string at a certain string.
+```csharp
+"SplitAt".SplitAt("it") => [ "Spl", "At" ]
+```
+
 ----
 ### string.SFormat that does not crash
 This method is losing its value with the adoptiojn of [string interpolation](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated).
@@ -42,22 +73,6 @@ log.Error( string.Format( "Method {0} threw an exception with message {1}", meth
 throws an exception.  Resharper warns you but without such a tool you will get a string formatting? exception at runtime and the real exception wasn't logged.
 That is why you have unit tests you might say but 1) do you really have 100% test coveraget and 2) if you know the method succeeds no test is needed.
 
-----
-### Left, Right and Mid
-##### The problem solved
-Today's functionality for taking left, right and mid of a string is not as easy as Left$(mystring,length), Right$(mystring,length) and Mid$(mystring,startIndex,length) from the BASIC hey days.
-
-Feel free to take Left, Right and Mid of a string without being afraid of stepping outside the string length as we are with Substr.
-```csharp
-"SplitAt".Left(5) => "Split"
-"SplitAt".Right(2) => "At"
-"SplitAt".Left(100) => "SplitAt"
-"SplitAt".Mid(4,2) => "tA"
-"SplitAt".Mid(5,100) => "At"
-"SplitAt".Mid(6,3) => "itA"
-```
-----
-## Parse
 ### Parse.StringLine 
 Think of it as a slightly better or more complex `string.Split` or think of it as what is called for every row in a CSV file.  
 `Parse.StringLine( "abc,def" )` => [ "abc", "def" ]  
