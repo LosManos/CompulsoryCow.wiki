@@ -1,6 +1,5 @@
 ## CompulsoryCow.AreEqual
 
-----
 ### AreEqual.Public
 #### The problem solved
 Comparing two objects in C# requires comparing every property or field one by one. To add insult to injury, reference objects are compared by their references. This can be solved by overriding Equals and operators, a task that is easy to do wrong.
