@@ -2,13 +2,13 @@
 
 ### The problem solved
 
-This method permutates the input parameters.
-
 The thought of usage is for testing, to make up all possible parameter inputs for a method and then permutate them.
 
-It would probably be unwise to have an <see cref="System.Int32"/> or <see cref="System.Char"/> as input parameters as the permutations would be ridiculously many.
+The same result could be achieved by writing a bunch of nested loops for hand but what is the fun in that?
 
-A <see cref="System.String"/> as input parameter would be even worse as it has in infinity of possible values.
+It would probably be unwise to have an `System.Int32` or `System.Char` as input parameters as the permutations would be ridiculously many.
+
+A `System.String` as input parameter would be even worse as it has an infinit number of possible values.
 
 ### Example of usage:
 
