@@ -1,6 +1,8 @@
 ## CompulsoryCow.Permutation
 
-### The problem solved
+### static IEnumerable<Parameters> Permutate(IEnumerable<Parameters> parametersCollection)
+
+#### The problem solved
 
 The thought of usage is for testing, to make up all possible parameter inputs for a method and then permutate them.
 
@@ -10,7 +12,7 @@ It would probably be unwise to have an `System.Int32` or `System.Char` as input 
 
 A `System.String` as input parameter would be even worse as it has an infinit number of possible values.
 
-### Example of usage:
+#### Example of usage:
 
 If the signature of the method to test looks like:  
 
