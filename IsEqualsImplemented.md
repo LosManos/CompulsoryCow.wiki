@@ -1,6 +1,5 @@
 ## CompulsoryCow.IsEqualsImplemented
 
-----
 ### HasEqualsBeenDeclared
 #### The problem solved
 Is an explicit Equals declared for a class or not? This method will answer True or False for that. Quite limited usefulness.
