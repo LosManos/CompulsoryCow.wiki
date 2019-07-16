@@ -1,5 +1,5 @@
 ## CompulsoryCow.ReachIn
-----
+
 ### ReachIn
 #### The problem solved
 There are certain times the scope (private, public etc.) for a member (field, property, method) or class is a hindrance.
