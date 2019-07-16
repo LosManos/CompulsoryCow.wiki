@@ -1,6 +1,5 @@
 ## StringExtensions
 
-----
 ### Left, Right and Mid
 ##### The problem solved
 Today's functionality for taking left, right and mid of a string is not as easy as Left$(mystring,length), Right$(mystring,length) and Mid$(mystring,startIndex,length) from the BASIC hey days.
@@ -71,21 +70,4 @@ will fail no matter which method one uses.
 ##### Info
 log.Error( string.Format( "Method {0} threw an exception with message {1}", methodName ) );
 throws an exception.  Resharper warns you but without such a tool you will get a string formatting? exception at runtime and the real exception wasn't logged.
-That is why you have unit tests you might say but 1) do you really have 100% test coveraget and 2) if you know the method succeeds no test is needed.
-
-### Parse.StringLine 
-Think of it as a slightly better or more complex `string.Split` or think of it as what is called for every row in a CSV file.  
-`Parse.StringLine( "abc,def" )` => [ "abc", "def" ]  
-`Parse.StringLine( "abc\",\"def" )` => [ "abc\"def" ]  
-
-### Parse.String
-This method is also a `string.Split` with some extra bells and some fewer whistles. It's raison d'être is that it converts ever item to its type.
-`Parse.String( "\"abc\",1, 1.0, , \"\"" )` => [ (string)"abc", (int)1, (double)1.0, (object)null, (string)"" ]
-
-One can make the rules oneself by sending in a list of `Func<...>` that decides whether a word is a string or an int or a bool or your own type.
-
-    var parse = new Parse(
-        new ParseOptions { ImplicitString = false }, // Just some settings. We might get rid of standard settings in the future.
-        new WordParser[] { (word, implicitString) => // A list of...
-            new WordParseResult( word == "1", word == "1" ? bool.Parse(word) : false ),  // ...word parsers....
-            new WordParseResult( word == "yes", word == "yes" ? bool.Parse(word) : false ) });  // ...run after each other.
+That is why you have unit tests you might say but 1) do you really have 100% test coverage and 2) if you know the method succeeds no test is needed.
