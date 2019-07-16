@@ -1,6 +1,5 @@
 ## CompulsoryCow.Meta
 
-----
 ### Meta info helper 
 #### The problem solved
 Getting meta information in C# can be tricky. Some helper method can come in handy.
