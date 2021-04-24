@@ -48,3 +48,4 @@ Warning: These methods might be deprecated in the future in favour of ReachIn.
 ```
 var properties = Meta.GetPublicProperties(anObject);
 ```
+Returns an array of all public properties on an object.
