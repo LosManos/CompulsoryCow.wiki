@@ -1,5 +1,9 @@
 ## CompulsoryCow.IsEqualsImplemented
 
+### Does
+* HasEqualsBeenDeclared method for telling if a class has explicitly declared the Equals method at all.
+* IsEqualsImplementedCorrectly method for telling if a class has implemented the Equals method correctly.
+
 ### HasEqualsBeenDeclared
 #### The problem solved
 Is an explicit Equals declared for a class or not? This method will answer True or False for that. Quite limited usefulness.
@@ -12,3 +16,6 @@ So IsEqualsImplemententedCorrectly to the rescue. Call it with two objects with 
 ### AreAllEqualsImplementedCorrectly
 #### The problem solved
 Like IsEqualsImplementedCorrectly but on an assembly scale. Hand it an assembly and you get all failing Equals implementations back.
+
+### Code
+[Verify](https://github.com/LosManos/CompulsoryCow/blob/master/CompulsoryCow.IsEqualsImplemented/CompulsoryCow.IsEqualsImplemented/Verify.cs)
