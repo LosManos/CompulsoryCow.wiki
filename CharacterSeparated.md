@@ -16,3 +16,6 @@ One can make the rules oneself by sending in a list of `Func<...>` that decides 
         new WordParser[] { (word, implicitString) => // A list of...
             new WordParseResult( word == "1", word == "1" ? bool.Parse(word) : false ),  // ...word parsers....
             new WordParseResult( word == "yes", word == "yes" ? bool.Parse(word) : false ) });  // ...run after each other.
+
+### Code
+[Parse](https://github.com/LosManos/CompulsoryCow/blob/master/CompulsoryCow.CharacterSeparated/CompulsoryCow.CharacterSeparated/Parse.cs)
