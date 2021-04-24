@@ -18,3 +18,6 @@ or more complex, for nexted classes:
 ```
 var isObjectDeepCopyCorrect = AreEqual.Public(Depth.Infinite, source, destination);
 ```
+
+#### Code
+[AreEqual](https://github.com/LosManos/CompulsoryCow/blob/master/CompulsoryCow.AreEqual/CompulsoryCow.AreEqual/AreEqual.cs)
