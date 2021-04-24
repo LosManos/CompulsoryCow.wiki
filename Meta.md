@@ -41,6 +41,7 @@ class MyClass{
 var method = Meta.GetPrivateMethod(anObject, "GetCustomer");
 method.Invoke(anObject, new[]{42});
 ```
+Warning: These methods might be deprecated in the future in favour of ReachIn.
 
 ##### GetPublicProperties
 *GetPublicProperties*
