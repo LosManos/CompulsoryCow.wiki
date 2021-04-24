@@ -1,0 +1,1 @@
+[Code](https://github.com/LosManos/CompulsoryCow/blob/master/CompulsoryCow.AreEqual/CompulsoryCow.AreEqual/AreEqual.cs)
