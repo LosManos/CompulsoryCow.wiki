@@ -1,7 +1,5 @@
 ## CompulsoryCow.ReachIn
 
-### ReachIn
-
 ### Does
 Makes it easy to call private (and protected) methods, fields and properties.
 
