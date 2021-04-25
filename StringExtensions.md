@@ -71,7 +71,10 @@ MyClass myObject = null;
 ```
 will fail no matter which method one uses.
 
-##### Info
+#### Info
 log.Error( string.Format( "Method {0} threw an exception with message {1}", methodName ) );
 throws an exception.  Resharper warns you but without such a tool you will get a string formatting? exception at runtime and the real exception wasn't logged.
 That is why you have unit tests you might say but 1) do you really have 100% test coverage and 2) if you know the method succeeds no test is needed.
+
+### Code
+[Extensions](https://github.com/LosManos/CompulsoryCow/tree/master/CompulsoryCow.StringExtensions/CompulsoryCow.StringExtensions)
