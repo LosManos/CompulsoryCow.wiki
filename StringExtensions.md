@@ -34,10 +34,11 @@ Split a string at a certain string.
 
 ----
 ### string.SFormat that does not crash
-This method is losing its value with the adoptiojn of [string interpolation](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated).
+This method is losing its value with the adoption of [string interpolation](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated).  
+This method will probably be deprecated.
 
 #### The problem solved
-The normal Microsoft [string.Format](https://docs.microsoft.com/en-us/dotnet/api/system.string.format?view=net-5.0) _throws an exception_ when the {n} are more than the arguments.  Throwing an exception might be ok during the development phase but maybe not later on; especially during production when logging to a file.
+The normal Microsoft [string.Format](https://docs.microsoft.com/en-us/dotnet/api/system.string.format?view=net-5.0) _throws an exception_ when the {n}s are more than the number of arguments.  Throwing an exception might be ok during the development phase but maybe not later on; especially during production when logging to a file.
 Read this again:  If a system is running in production the log files are often the only way to search for problems.  _We want the logging to log, not throw exception._
 
 ```csharp
