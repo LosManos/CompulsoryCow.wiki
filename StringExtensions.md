@@ -1,7 +1,10 @@
 ## StringExtensions
 
+### Does
+Adds convenient methods to the string class.
+
 ### Left, Right and Mid
-##### The problem solved
+#### The problem solved
 Today's functionality for taking left, right and mid of a string is not as easy as Left$(mystring,length), Right$(mystring,length) and Mid$(mystring,startIndex,length) from the BASIC hey days.
 
 Feel free to take Left, Right and Mid of a string without being afraid of stepping outside the string length as we are with Substr.
@@ -16,7 +19,7 @@ Feel free to take Left, Right and Mid of a string without being afraid of steppi
 
 ----
 ### SplitAt
-##### The problem solved
+#### The problem solved
 Splitting a string is often needed.  The built in Split method cannot split at a certain index or with a string as splitter.
 
 Split a string at a certain index.
@@ -33,8 +36,8 @@ Split a string at a certain string.
 ### string.SFormat that does not crash
 This method is losing its value with the adoptiojn of [string interpolation](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated).
 
-##### The problem solved
-The normal Microsoft string.Format _throws an exception_ when the {n} are more than the arguments.  Throwing an exception might be ok during the development phase but maybe not later on; especially during production when logging to a file.
+#### The problem solved
+The normal Microsoft [string.Format](https://docs.microsoft.com/en-us/dotnet/api/system.string.format?view=net-5.0) _throws an exception_ when the {n} are more than the arguments.  Throwing an exception might be ok during the development phase but maybe not later on; especially during production when logging to a file.
 Read this again:  If a system is running in production the log files are often the only way to search for problems.  _We want the logging to log, not throw exception._
 
 ```csharp
