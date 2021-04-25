@@ -3,7 +3,7 @@
 ### Does
 Permutate method for permutation all possible values/objects sent to it.  
 It takes a list of list where a latter list is the possible values/objects. Use it for permutating all possible values to send to a method.  
-See the test methods for example of its usage. When you get your head around it, it is quite nifty.
+See the test methods for example of its usage. When you get your head around it, it is quite nifty. Typically used for testing all possible inputs to a method.
 
 ### Permutate
 `static IEnumerable<Parameters> Permutate(IEnumerable<Parameters> parametersCollection)`
