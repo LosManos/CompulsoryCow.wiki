@@ -1,5 +1,10 @@
 ## CompulsoryCow.Permutation
 
+### Does
+Permutate method for permutation all possible values/objects sent to it.  
+It takes a list of list where a latter list is the possible values/objects. Use it for permutating all possible values to send to a method.  
+See the test methods for example of its usage. When you get your head around it, it is quite nifty.
+
 ### Permutate
 `static IEnumerable<Parameters> Permutate(IEnumerable<Parameters> parametersCollection)`
 
@@ -40,3 +45,7 @@ For more example of usage, see test code.
 It would probably be unwise to have an `System.Int32` or `System.Char` as input parameters as the permutations would be ridiculously many.
 
 A `System.String` as input parameter would be even worse as it has an infinit number of possible values.
+
+### Code
+[Permutation](https://github.com/LosManos/CompulsoryCow/blob/master/CompulsoryCow.Permutation/CompulsoryCow.Permutation/Permutation.Permutation.cs)
+[Scroll](https://github.com/LosManos/CompulsoryCow/blob/master/CompulsoryCow.Permutation/CompulsoryCow.Permutation/Permutation.Scroll.cs)
