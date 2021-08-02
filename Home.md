@@ -5,6 +5,7 @@ Useful functionality in Dotnet/C#. Will in the future take over from [Compulsory
 [CompulsoryCow.AreEqual](AreEqual)  
 [Compulsorycow.CharacterSeparated](CharacterSeparated)  
 [CompulsoryCow.DateTimeAbstractions](DateTimeAbstractions)  
+[CompulsoryCow.AssemblyAbstractions](AssemblyAbstractions)  
 [CompulsoryCow.DeSerialiser](DeSerialiser)  
 [CompulsoryCow.IsEqualsImplemented](IsEqualsImplemented)  
 [CompulsoryCow.Meta](Meta)  
