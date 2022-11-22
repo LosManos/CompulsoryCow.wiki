@@ -26,8 +26,8 @@ the code would be:
 ```
 var permutations = Permutation.Permutate(
     new object[][]{
-        new object[]{false, true}, 
-        new object[]{Role.User, Role.Admin, Role.System},
+        Permutation.AllBools(), 
+        Permutation.AllIEnumItems<Role>(),
         new string[]{"", "whatever"}
     });
     foreach( perm in permutation ){
@@ -37,6 +37,23 @@ var permutations = Permutation.Permutate(
         var companyName = (string)params[2[;
         ...
     }
+```
+And a test would look like:
+```
+public static IEnumerable<object[]> TestData()
+{
+    return Permutation.Permutate(
+        Permutation.AllBools(), 
+        Permutation.AllIEnumItems<Role>(),
+        new string[]{"", "whatever"}
+    ).ToTestData();
+}
+
+[Theory]
+[InlineData( nameof( TestData ) )]
+public void Can_Authorise( bool isUserLoggedOn, Role role, string companyName )
+{
+    ...
 ```
 For more example of usage, see test code.
 
