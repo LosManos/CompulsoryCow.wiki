@@ -8,12 +8,10 @@ Get various meta information.
 #### The problem solved
 Getting meta information in C# can be tricky. Some helper method can come in handy.
 
-For instance get the name of a method of property without writing a string that later might be wrong when the method name is updated.
-Not yet implemented at github.  Code resides at [code.google](http://code.google.com/p/compulsorycat/) for the time being.
-
 ##### GetCallingMethod
 
 This method gets information about whatever called your code.
+It walks the stack which might be expensive.
 
 ```
 void MyFirstMethod(){
@@ -24,6 +22,8 @@ void MySecondMethod(){
 	//	callingMethod.Name is now "MyFirstMethod".
 }
 ```
+
+##### GetClass
 
 ##### GetProperty
 This method gets information about the property you are in.
