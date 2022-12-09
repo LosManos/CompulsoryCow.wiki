@@ -29,13 +29,20 @@ void MySecondMethod(){
 This method returns the System.Type of the class in the parameter.
 If nothing is found an System.ArgumentException exception is thrown.
 
-##### GetClassOrNull
+##### static Type GetClassOrNull(Type objectType, string className)
 This method retuns the System.Type of the class in the parameter.
 If nothing is found null is returned.
 
-##### GetClass<T>
+##### static Type GetClass<T>(string className)
 This method retuns the System.Type of the class in the parameter.
 If nothing is found an System.ArgumentException exception is thrown.
+
+##### static Type GetClass(string assemblyName, string @namespace, string className)
+This  method retrieves a class by its Assembly, Namespace and Class name.
+If nothing is found an System.ArgumentException exception is thrown.
+See https://msdn.microsoft.com/en-us/library/w3f99sx1.aspx for how to write more complex class names
+like nested and generic.
+Hint: Nested classes are denoted with a + character like "Customer+Address".
 
 ##### GetProperty
 This method gets information about the property you are in.
