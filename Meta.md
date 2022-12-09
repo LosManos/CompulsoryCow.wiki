@@ -66,12 +66,16 @@ method.Invoke(anObject, new[]{42});
 ```
 Warning: These methods might be deprecated in the future in favour of ReachIn.
 
-##### GetPublicProperties
-*GetPublicProperties*
-```
-var properties = Meta.GetPublicProperties(anObject);
-```
-Returns an array of all public properties on an object.
+#### GetPublicProperties
+##### static PropertyInfo[] GetPublicProperties(Type type, bool recurse = false, bool distinct = false)
+
+This method returns PropertyInfo for all public properties for a type.
+Use `recurse` for telling it to, recursively, dive into properties.
+Note: Types can be complex so make sure it can follow yor properties' types,
+them being classes or enumerations or arrays or whatnot.
+
+Use it like so:
+`var ps = GetPublicProperties(typeof(T), true);`
 
 ##### GetCallingMethod
 A method retrieving information about the calling method. Warning: This method might be deprecated as it only works properly in debug compile and doesn't behave as expected as it contains the historical where-you've-been but rather [where it will go when it returns](https://stackoverflow.com/a/15368508/521554).
