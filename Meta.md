@@ -23,7 +23,9 @@ void MySecondMethod(){
 }
 ```
 
-##### GetClass
+#### GetClass
+
+##### static Type GetClass(this object me, string className)
 This method returns the System.Type of the class in the parameter.
 If nothing is found an System.ArgumentException exception is thrown.
 
