@@ -1,5 +1,7 @@
 ## CompulsoryCow.IsEqualsImplemented
 
+NOTE: Deprecated, use IsImplemented instead.
+
 ### Does
 * HasEqualsBeenDeclared method for telling if a class has explicitly declared the Equals method at all.
 * IsEqualsImplementedCorrectly method for telling if a class has implemented the Equals method correctly.
