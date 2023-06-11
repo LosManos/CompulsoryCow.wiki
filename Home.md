@@ -7,7 +7,7 @@ Useful functionality in Dotnet/C#. Will in the future take over from [Compulsory
 [CompulsoryCow.DateTimeAbstractions](DateTimeAbstractions)  
 [CompulsoryCow.AssemblyAbstractions](AssemblyAbstractions)  
 [CompulsoryCow.DeSerialiser](DeSerialiser)  
-[CompulsoryCow.IsEqualsImplemented](IsEqualsImplemented)  
+[CompulsoryCow.IsEqualsImplemented](IsEqualsImplemented) Note: Deprecated, use IsImplemented instead.  
 [CompulsoryCow.IsImplemented](IsImplemented)  
 [CompulsoryCow.Meta](Meta)  
 [CompulsoryCow.Permutation](Permutation)  
