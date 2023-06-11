@@ -8,6 +8,7 @@ Useful functionality in Dotnet/C#. Will in the future take over from [Compulsory
 [CompulsoryCow.AssemblyAbstractions](AssemblyAbstractions)  
 [CompulsoryCow.DeSerialiser](DeSerialiser)  
 [CompulsoryCow.IsEqualsImplemented](IsEqualsImplemented)  
+[CompulsoryCow.IsImplemented](IsImplemented)  
 [CompulsoryCow.Meta](Meta)  
 [CompulsoryCow.Permutation](Permutation)  
 [CompulsoryCow.ReachIn](ReachIn)  
